@@ -1,0 +1,83 @@
+# =========================
+# .NET Build & Output
+# =========================
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+bld/
+publish/
+artifacts/
+*.nupkg
+*.snupkg
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.log
+project.lock.json
+project.fragment.lock.json
+
+# =========================
+# Test Results & Coverage
+# =========================
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+TestResults/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
+*.opencover.xml
+
+# =========================
+# IDEs & Editors
+# =========================
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*~
+
+# =========================
+# Security, Secrets & Keys (OWASP Hygiene)
+# =========================
+.env
+.env.*
+!.env.example
+secrets.json
+appsettings.Local.json
+appsettings.*.local.json
+*.pfx
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+
+# =========================
+# Local Databases & Files
+# =========================
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+
+# =========================
+# OS Junk
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
